@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:layout_marginTop="20dp"
+    android:background="@drawable/fundo">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/seja_bem_vindo_no_mundo_de_hogwarts"
+        android:layout_marginTop="30dp"
+        android:layout_marginStart="30dp"
+        android:layout_marginEnd="30dp"
+        android:textSize="20sp"
+        android:textColor="#B0E0E6"
+        android:gravity="center"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/era_uma_vez_um_garoto_chamado_harry_que_levava_uma_vida_comum_sem_imaginar_que_seu_destino_era_muito_diferente_no_dia_em_que_completou_11_anos_ele_recebeu_uma_carta_misteriosa_convidando_o_para_estudar_na_famosa_escola_de_magia_hogwarts_ao_chegar_l_harry_descobriu_um_mundo_cheio_de_magia_amizades_e_aventuras_ele_aprendeu_a_lan_ar_feiti_os_voar_em_vassouras_e_conhecer_criaturas_m_gicas_incr_veis_durante_sua_jornada_fez_grandes_amigos_e_enfrentou_desafios_importantes_mostrando_coragem_e_bondade_assim_harry_viveu_muitas_hist_rias_inesquec_veis_no_mundo_m_gico_criado_por_j_k_rowling_um_lugar_cheio_de_mist_rios_magia_e_imagina_o_venha_conhecer_o_mundo_m_gico"
+        android:layout_marginTop="20dp"
+        android:layout_marginStart="30dp"
+        android:layout_marginEnd="30dp"
+        android:textSize="16sp"
+        android:textColor="#E0FFFF"/>
+
+    <Button
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:layout_marginStart="30dp"
+        android:layout_marginEnd="30dp"
+        android:layout_gravity="center"
+        android:text="@string/venha_ver"
+        android:textColor="#E0FFFF"
+        android:alpha="0.8"
+        android:id="@+id/bt_venha"/>
+</LinearLayout>
