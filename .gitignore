@@ -1,4 +1,7 @@
+.idea
 *.iml
+build/
+.gradle/
 .gradle
 /local.properties
 /.idea/caches
